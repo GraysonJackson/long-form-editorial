@@ -1,0 +1,141 @@
+/* Reading Progress Bar */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background-color: #000;
+  width: 0%;
+  z-index: 1000;
+  transition: width 0.1s linear;
+}
+
+/* Article Layout */
+.article-content {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.article-header {
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.article-header .article-title {
+  font-size: 2.5rem;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.article-deck {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: #444;
+  font-style: italic;
+}
+
+/* Body Typography */
+.article-body {
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.article-body p {
+  margin-bottom: 1.5em;
+}
+
+.article-body h2 {
+  font-size: 1.75rem;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.article-body h3 {
+  font-size: 1.35rem;
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Drop Cap */
+.drop-cap::first-letter {
+  font-family: var(--font-display);
+  font-size: 4.5rem;
+  float: left;
+  line-height: 0.8;
+  padding-right: 0.15em;
+  padding-top: 0.05em;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+/* Pull Quote */
+.pullquote {
+  margin: 3rem 0;
+  padding: 2rem 0;
+  border-top: 2px solid var(--color-accent);
+  border-bottom: 2px solid var(--color-accent);
+}
+
+.pullquote blockquote {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  line-height: 1.5;
+  font-style: italic;
+  color: #333;
+  margin: 0;
+}
+
+.pullquote figcaption {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: #666;
+  margin-top: 1rem;
+  font-style: normal;
+}
+
+/* Back Link */
+.back-link {
+  font-size: 0.875rem;
+  color: #666;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.back-link:hover {
+  color: var(--color-accent);
+}
+
+/* Article Footer */
+.article-footer {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-border);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .article-header .article-title {
+    font-size: 2rem;
+  }
+
+  .article-deck {
+    font-size: 1.1rem;
+  }
+
+  .article-body {
+    font-size: 1rem;
+  }
+
+  .drop-cap::first-letter {
+    font-size: 3.5rem;
+  }
+
+  .pullquote blockquote {
+    font-size: 1.2rem;
+  }
+}
