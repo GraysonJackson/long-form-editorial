@@ -1,0 +1,16 @@
+{
+  "name": "long-form-editorial",
+  "version": "1.0.0",
+  "description": "Working Notes — Long-form technical publication by Grayson Jackson",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node -e \"const fs = require('fs'); if (fs.existsSync('articles')) fs.cpSync('articles', 'out/articles', {recursive: true});\"",
+    "preview": "vite preview",
+    "test": "node test.js"
+  },
+  "devDependencies": {
+    "vite": "^5.4.14"
+  }
+}

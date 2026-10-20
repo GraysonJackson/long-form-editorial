@@ -1,18 +1,22 @@
-# Long-Form Editorial Swiss Editorial:
- typography-first design for long-form content. Strict grid, large type scale contrast, red or black as the only accent. No drop shadows, no gradients. Proves understanding type hierarchy without relying on decoration.
+# Working Notes
 
-[Live Demo](https://graysonjackson.github.io/long-form-editorial/)
+Three technical articles about seeded mystery logic, resumable content ingestion, and inspecting file bytes. Articles are static HTML with optional interactive examples.
 
-## What It Does 
-Reading-progress bar tied to scroll position. Pull-quote component that programmatically pulls the largest sentence from a paragraph and enlarges it. Table-of-contents highlights active section via IntersectionObserver. 
-## Design Decisions 
-Print-inspired details make this feel like a real publication. Hanging punctuation, a baseline grid, footnotes that appear in margin on wide viewports and as tap-to-expand on mobile. The pull-quote component was designed to demonstrate programmatic typography, it reads paragraph content, identifies the most impactful sentence, and styles it differently.
-## Tech Stack
- **HTML/CSS/JS** - No frameworks, no build step 
- **IntersectionObserver API** - Section tracking for TOC highlighting
-  **CSS Custom Properties** - Consistent type scale and spacing ## Getting Started
+[Read Working Notes](https://graysonjackson.github.io/long-form-editorial/)
 
-```bash
-# Serve locally
-npx serve .
-# Or open index.html directly in browser
+```sh
+npm ci
+npm test
+npm run build
+npm run preview
+```
+
+Vite builds the static pages into `out/`, published by GitHub Pages under `/long-form-editorial/`. The articles remain readable without JavaScript. The browser enhances contents navigation, reading progress, the simplified suspect example, and a byte-inspection example.
+
+## Reproducible fixture
+
+`public/fixtures/` contains an original 33-byte PNG header specimen and its signature-damaged counterpart. Neither is a complete image: no pixel payload is provided. `npm test` checks their exact bytes, the known CRC-32 test vector, and the calculated IHDR checksum. The example never claims that a header restoration recovers a whole image.
+
+## Credits
+
+Text and examples explain Grayson Jackson's projects. Date & Deduce credits the team in its article and public release. Font files are served by Google Fonts under their distribution licenses. No generated illustration or product image is used.
